@@ -88,11 +88,11 @@ We have followed below steps to successfully complete this lab assignment:
 ## Dharani:
 * Established connection with firebase and implemented user based login.
 * Implemented cordova plugin
-* Tried connecting emulator (worked till Friday but due to further implementation it stopped working on Saturday).Tried 
-  hard to solve errors. As we dont have time both of us again worked on Pavan's laptop.
+* Connected with my emulator. It worked till Friday but due to further code implementation it stopped working on 
+  Saturday but tried hard to solve errors, However its a great learning. As we dont have time both of us again worked on 
+  Pavan's laptop.
 * Contributed for Reporting on Canvas, GitHub and submission of lab work.
    
-
 ## Pavan Kumar:
 * Implemented Firebase storage
 * Established emulator connection ( with lot of hurdles, but its a good learning)
