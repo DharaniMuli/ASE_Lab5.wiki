@@ -83,5 +83,22 @@ We have followed below steps to successfully complete this lab assignment:
 # Issues/Limitations:
 1.	We faced issues while running our app in emulator for eg: Device not found, 
 2.	Also faced many problems with Ionic 4 as many things are deprecated in ionic 4, which took us lot of time to solve error and made our app up and running.
+
+# Team Contribution:
+## Dharani:
+* Established connection with firebase and implemented user based login.
+* Implemented cordova plugin
+* Tried connecting emulator (worked till Friday but due to further implementation it stopped working on Saturday).Tried 
+  hard to solve errors. As we dont have time both of us again worked on Pavan's laptop.
+* Contributed for Reporting on Canvas, GitHub and submission of lab work.
+   
+
+## Pavan Kumar:
+* Implemented Firebase storage
+* Established emulator connection ( with lot of hurdles, but its a good learning)
+* Contributed for Reporting on Canvas, GitHub and submission of lab work.
+   
+
+
 # Conclusion:
 We got hands-on experience with Ionic framework, its features and firebase. Also made us to build and publish our app which we feel like an achievement. This lab assignment encouraged us to build a new Realtime hybrid applications.
